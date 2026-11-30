@@ -23,8 +23,10 @@ namespace ComputerShop_Team6
         {
             openFileDialog1.FileName = "";
             //openFileDialog1.Filter = "Image Files | *.png *.jpg *.jpeg *.bmp;";
-            openFileDialog1.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp;*.webp)|*.png;*.JPG;*.JPEG;*.BMP;*.PNG;*.jpg;*.jpeg;*.bmp;*webp";
-            openFileDialog1.FilterIndex = 4;
+            //openFileDialog1.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp;*.webp)|*.png;*.JPG;*.JPEG;*.BMP;*.PNG;*.jpg;*.jpeg;*.bmp;*webp";
+            //openFileDialog1.FilterIndex = 4;
+            openFileDialog1.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp;*.webp)|*.png;*.jpg;*.jpeg;*.bmp;*.webp|All Files (*.*)|*.*";
+            openFileDialog1.FilterIndex = 1;
             if (openFileDialog1.ShowDialog() == DialogResult.OK)
             {
                 pbProductPicture.Image = Image.FromFile(openFileDialog1.FileName);
