@@ -15,6 +15,7 @@ namespace ComputerShop_Team6
     public partial class frmStockIn : Form
     {
         SqlConnection conn = DbConnection.GetSqlConnection();
+        frmProduct pd = new frmProduct();
         public frmStockIn()
         {
             InitializeComponent();
@@ -201,7 +202,51 @@ namespace ComputerShop_Team6
                 }
             }
         }
+        private void dgviewStyle()
+        {
+            Color blue = Color.FromArgb(0, 102, 204);
+            Color text = Color.FromArgb(32, 39, 49);
 
+            BackColor = Color.FromArgb(245, 247, 250);
+            Font = new Font("Segoe UI", 12F);
+            ForeColor = text;
+            var grid = dgviewStockIn;
+            grid.BackgroundColor = Color.White;
+            grid.BorderStyle = BorderStyle.None;
+            grid.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            grid.GridColor = Color.FromArgb(232, 236, 241);
+            grid.EnableHeadersVisualStyles = false;
+            grid.RowHeadersVisible = false;
+            grid.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            grid.MultiSelect = false;
+            grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+
+            grid.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            grid.ColumnHeadersHeightSizeMode =
+                DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            grid.ColumnHeadersHeight = 42;
+            grid.ColumnHeadersDefaultCellStyle.BackColor =
+                Color.FromArgb(241, 244, 248);
+            grid.ColumnHeadersDefaultCellStyle.ForeColor = text;
+            grid.ColumnHeadersDefaultCellStyle.Font =
+                new Font("Segoe UI", 10F, FontStyle.Bold);
+            grid.ColumnHeadersDefaultCellStyle.SelectionBackColor =
+                Color.FromArgb(241, 244, 248);
+            grid.ColumnHeadersDefaultCellStyle.SelectionForeColor = text;
+
+            grid.RowTemplate.Height = 40;
+            foreach (DataGridViewRow row in grid.Rows)
+                row.Height = 40;
+
+            grid.DefaultCellStyle.BackColor = Color.White;
+            grid.DefaultCellStyle.ForeColor = text;
+            grid.DefaultCellStyle.SelectionBackColor =
+                Color.FromArgb(225, 239, 255);
+            grid.DefaultCellStyle.SelectionForeColor = text;
+            grid.DefaultCellStyle.Padding = new Padding(8, 4, 8, 4);
+            grid.AlternatingRowsDefaultCellStyle.BackColor =
+                Color.FromArgb(249, 251, 253);
+        }
         private void frmStockIn_Load(object sender, EventArgs e)
         {
             txtStockInId.Enabled = false;
@@ -211,6 +256,8 @@ namespace ComputerShop_Team6
             Show_Supplier();
             Show_Employee(1);
             Show_StockIn();
+            dgviewStyle();
+            
         }
 
         private void txtQty_TextChanged(object sender, EventArgs e)
