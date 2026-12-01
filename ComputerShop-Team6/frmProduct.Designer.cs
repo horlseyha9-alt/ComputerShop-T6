@@ -113,7 +113,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(357, 55);
+            this.label4.Location = new System.Drawing.Point(371, 55);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(64, 24);
             this.label4.TabIndex = 6;
@@ -122,7 +122,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(357, 10);
+            this.label5.Location = new System.Drawing.Point(371, 10);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(56, 24);
             this.label5.TabIndex = 8;
@@ -131,7 +131,7 @@
             // txtUnitPrice
             // 
             this.txtUnitPrice.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtUnitPrice.Location = new System.Drawing.Point(428, 98);
+            this.txtUnitPrice.Location = new System.Drawing.Point(442, 98);
             this.txtUnitPrice.Name = "txtUnitPrice";
             this.txtUnitPrice.Size = new System.Drawing.Size(202, 32);
             this.txtUnitPrice.TabIndex = 11;
@@ -139,7 +139,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(355, 100);
+            this.label6.Location = new System.Drawing.Point(369, 100);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(66, 24);
             this.label6.TabIndex = 10;
@@ -148,7 +148,7 @@
             // txtSalePrice
             // 
             this.txtSalePrice.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtSalePrice.Location = new System.Drawing.Point(755, 10);
+            this.txtSalePrice.Location = new System.Drawing.Point(779, 10);
             this.txtSalePrice.Name = "txtSalePrice";
             this.txtSalePrice.Size = new System.Drawing.Size(202, 32);
             this.txtSalePrice.TabIndex = 13;
@@ -156,7 +156,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(642, 16);
+            this.label7.Location = new System.Drawing.Point(666, 10);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(69, 24);
             this.label7.TabIndex = 12;
@@ -165,7 +165,7 @@
             // txtQtyInStock
             // 
             this.txtQtyInStock.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtQtyInStock.Location = new System.Drawing.Point(755, 55);
+            this.txtQtyInStock.Location = new System.Drawing.Point(779, 55);
             this.txtQtyInStock.Name = "txtQtyInStock";
             this.txtQtyInStock.Size = new System.Drawing.Size(202, 32);
             this.txtQtyInStock.TabIndex = 15;
@@ -173,7 +173,7 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(642, 57);
+            this.label8.Location = new System.Drawing.Point(666, 57);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(84, 24);
             this.label8.TabIndex = 14;
@@ -182,7 +182,7 @@
             // cboSupplier
             // 
             this.cboSupplier.FormattingEnabled = true;
-            this.cboSupplier.Location = new System.Drawing.Point(428, 8);
+            this.cboSupplier.Location = new System.Drawing.Point(442, 8);
             this.cboSupplier.Name = "cboSupplier";
             this.cboSupplier.Size = new System.Drawing.Size(202, 32);
             this.cboSupplier.TabIndex = 17;
@@ -190,7 +190,7 @@
             // cboCategory
             // 
             this.cboCategory.FormattingEnabled = true;
-            this.cboCategory.Location = new System.Drawing.Point(428, 52);
+            this.cboCategory.Location = new System.Drawing.Point(442, 52);
             this.cboCategory.Name = "cboCategory";
             this.cboCategory.Size = new System.Drawing.Size(202, 32);
             this.cboCategory.TabIndex = 18;
