@@ -58,5 +58,7 @@ namespace ComputerShop_Team6
         {
             OpenForm(new frmCustomer());
         }
+
+        
     }
 }
