@@ -16,11 +16,5 @@ namespace ComputerShop_Team6
         {
             InitializeComponent();
         }
-
-        private void btnExit_Click(object sender, EventArgs e)
-        {
-            frmSaleDetail sd = new frmSaleDetail();
-            sd.FormClosed += (s, args) => this.Close();
-        }
     }
 }
