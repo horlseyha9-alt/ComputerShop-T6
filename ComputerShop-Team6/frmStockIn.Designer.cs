@@ -56,7 +56,7 @@
             // cboSupplier
             // 
             this.cboSupplier.FormattingEnabled = true;
-            this.cboSupplier.Location = new System.Drawing.Point(121, 98);
+            this.cboSupplier.Location = new System.Drawing.Point(121, 84);
             this.cboSupplier.Name = "cboSupplier";
             this.cboSupplier.Size = new System.Drawing.Size(251, 32);
             this.cboSupplier.TabIndex = 33;
@@ -64,7 +64,7 @@
             // txtQty
             // 
             this.txtQty.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtQty.Location = new System.Drawing.Point(501, 53);
+            this.txtQty.Location = new System.Drawing.Point(501, 45);
             this.txtQty.Name = "txtQty";
             this.txtQty.Size = new System.Drawing.Size(251, 32);
             this.txtQty.TabIndex = 32;
@@ -73,7 +73,7 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(400, 57);
+            this.label8.Location = new System.Drawing.Point(400, 49);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(56, 24);
             this.label8.TabIndex = 31;
@@ -99,7 +99,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(17, 101);
+            this.label5.Location = new System.Drawing.Point(17, 87);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(56, 24);
             this.label5.TabIndex = 26;
@@ -125,7 +125,7 @@
             // cboProduct
             // 
             this.cboProduct.FormattingEnabled = true;
-            this.cboProduct.Location = new System.Drawing.Point(121, 53);
+            this.cboProduct.Location = new System.Drawing.Point(121, 46);
             this.cboProduct.Name = "cboProduct";
             this.cboProduct.Size = new System.Drawing.Size(251, 32);
             this.cboProduct.TabIndex = 36;
@@ -133,7 +133,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(17, 56);
+            this.label2.Location = new System.Drawing.Point(17, 49);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(56, 24);
             this.label2.TabIndex = 35;
@@ -142,7 +142,7 @@
             // cboEmployee
             // 
             this.cboEmployee.FormattingEnabled = true;
-            this.cboEmployee.Location = new System.Drawing.Point(121, 143);
+            this.cboEmployee.Location = new System.Drawing.Point(121, 122);
             this.cboEmployee.Name = "cboEmployee";
             this.cboEmployee.Size = new System.Drawing.Size(251, 32);
             this.cboEmployee.TabIndex = 38;
@@ -150,7 +150,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(20, 146);
+            this.label3.Location = new System.Drawing.Point(17, 125);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(67, 24);
             this.label3.TabIndex = 37;
@@ -162,7 +162,7 @@
             this.txtRemark.Location = new System.Drawing.Point(830, 7);
             this.txtRemark.Multiline = true;
             this.txtRemark.Name = "txtRemark";
-            this.txtRemark.Size = new System.Drawing.Size(303, 172);
+            this.txtRemark.Size = new System.Drawing.Size(303, 147);
             this.txtRemark.TabIndex = 42;
             // 
             // label6
@@ -177,7 +177,7 @@
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(400, 148);
+            this.label9.Location = new System.Drawing.Point(400, 126);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(37, 24);
             this.label9.TabIndex = 39;
@@ -186,7 +186,7 @@
             // txtTotal
             // 
             this.txtTotal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTotal.Location = new System.Drawing.Point(501, 98);
+            this.txtTotal.Location = new System.Drawing.Point(501, 83);
             this.txtTotal.Name = "txtTotal";
             this.txtTotal.Size = new System.Drawing.Size(251, 32);
             this.txtTotal.TabIndex = 44;
@@ -194,7 +194,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(400, 102);
+            this.label4.Location = new System.Drawing.Point(400, 87);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(38, 24);
             this.label4.TabIndex = 43;
@@ -202,48 +202,42 @@
             // 
             // dtpStockDate
             // 
-            this.dtpStockDate.Location = new System.Drawing.Point(501, 143);
+            this.dtpStockDate.Location = new System.Drawing.Point(501, 121);
             this.dtpStockDate.Name = "dtpStockDate";
             this.dtpStockDate.Size = new System.Drawing.Size(251, 32);
             this.dtpStockDate.TabIndex = 45;
             // 
             // btnAddNew
             // 
-            this.btnAddNew.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(102)))), ((int)(((byte)(204)))));
             this.btnAddNew.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAddNew.ForeColor = System.Drawing.Color.White;
             this.btnAddNew.Location = new System.Drawing.Point(1157, 8);
             this.btnAddNew.Name = "btnAddNew";
-            this.btnAddNew.Size = new System.Drawing.Size(188, 53);
+            this.btnAddNew.Size = new System.Drawing.Size(188, 44);
             this.btnAddNew.TabIndex = 46;
             this.btnAddNew.Text = "Add New";
-            this.btnAddNew.UseVisualStyleBackColor = false;
+            this.btnAddNew.UseVisualStyleBackColor = true;
             this.btnAddNew.Click += new System.EventHandler(this.btnAddNew_Click);
             // 
             // btnUpdate
             // 
-            this.btnUpdate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(185)))), ((int)(((byte)(129)))));
             this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnUpdate.ForeColor = System.Drawing.Color.White;
-            this.btnUpdate.Location = new System.Drawing.Point(1157, 67);
+            this.btnUpdate.Location = new System.Drawing.Point(1157, 58);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(188, 53);
+            this.btnUpdate.Size = new System.Drawing.Size(188, 44);
             this.btnUpdate.TabIndex = 49;
             this.btnUpdate.Text = "Update";
-            this.btnUpdate.UseVisualStyleBackColor = false;
+            this.btnUpdate.UseVisualStyleBackColor = true;
             this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
             // btnDelete
             // 
-            this.btnDelete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(68)))), ((int)(((byte)(68)))));
             this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDelete.ForeColor = System.Drawing.Color.White;
-            this.btnDelete.Location = new System.Drawing.Point(1157, 126);
+            this.btnDelete.Location = new System.Drawing.Point(1157, 108);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(188, 53);
+            this.btnDelete.Size = new System.Drawing.Size(188, 46);
             this.btnDelete.TabIndex = 50;
             this.btnDelete.Text = "Delete";
-            this.btnDelete.UseVisualStyleBackColor = false;
+            this.btnDelete.UseVisualStyleBackColor = true;
             this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             // 
             // dgviewStockIn
@@ -259,7 +253,6 @@
             this.dgviewStockIn.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgviewStockIn.Location = new System.Drawing.Point(21, 189);
             this.dgviewStockIn.Name = "dgviewStockIn";
-            this.dgviewStockIn.ReadOnly = true;
             this.dgviewStockIn.RowHeadersWidth = 51;
             this.dgviewStockIn.RowTemplate.Height = 24;
             this.dgviewStockIn.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;

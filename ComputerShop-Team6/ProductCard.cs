@@ -74,11 +74,5 @@ namespace ComputerShop_Team6
         {
 
         }
-
-        private void btnDetail_Click(object sender, EventArgs e)
-        {
-            frmSaleDetail saleDetail = new frmSaleDetail();
-            saleDetail.ShowDialog();
-        }
     }
 }

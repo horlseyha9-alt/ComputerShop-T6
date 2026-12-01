@@ -30,14 +30,13 @@
         {
             this.pnShowProduct = new Guna.UI2.WinForms.Guna2Panel();
             this.label1 = new System.Windows.Forms.Label();
+            this.btnDetail = new Guna.UI2.WinForms.Guna2Button();
             this.lblStock = new System.Windows.Forms.Label();
             this.lblSalePrice = new System.Windows.Forms.Label();
             this.lblProductName = new System.Windows.Forms.Label();
             this.lblSKU = new System.Windows.Forms.Label();
             this.lblCategory = new System.Windows.Forms.Label();
-            this.btnAddtocart = new Guna.UI2.WinForms.Guna2Button();
             this.pbProductPhoto = new System.Windows.Forms.PictureBox();
-            this.btnDetail = new Guna.UI2.WinForms.Guna2Button();
             this.pnShowProduct.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbProductPhoto)).BeginInit();
             this.SuspendLayout();
@@ -48,7 +47,6 @@
             this.pnShowProduct.BorderColor = System.Drawing.Color.Black;
             this.pnShowProduct.BorderRadius = 10;
             this.pnShowProduct.BorderStyle = System.Drawing.Drawing2D.DashStyle.Custom;
-            this.pnShowProduct.Controls.Add(this.btnAddtocart);
             this.pnShowProduct.Controls.Add(this.pbProductPhoto);
             this.pnShowProduct.Controls.Add(this.label1);
             this.pnShowProduct.Controls.Add(this.btnDetail);
@@ -60,7 +58,7 @@
             this.pnShowProduct.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnShowProduct.Location = new System.Drawing.Point(0, 0);
             this.pnShowProduct.Name = "pnShowProduct";
-            this.pnShowProduct.Size = new System.Drawing.Size(279, 235);
+            this.pnShowProduct.Size = new System.Drawing.Size(279, 250);
             this.pnShowProduct.TabIndex = 4;
             this.pnShowProduct.Paint += new System.Windows.Forms.PaintEventHandler(this.pnShowProduct_Paint);
             // 
@@ -73,6 +71,21 @@
             this.label1.TabIndex = 6;
             this.label1.Text = "-";
             this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            // 
+            // btnDetail
+            // 
+            this.btnDetail.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnDetail.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnDetail.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnDetail.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnDetail.FillColor = System.Drawing.Color.Black;
+            this.btnDetail.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnDetail.ForeColor = System.Drawing.Color.White;
+            this.btnDetail.Location = new System.Drawing.Point(7, 182);
+            this.btnDetail.Name = "btnDetail";
+            this.btnDetail.Size = new System.Drawing.Size(259, 45);
+            this.btnDetail.TabIndex = 5;
+            this.btnDetail.Text = "Detail";
             // 
             // lblStock
             // 
@@ -121,22 +134,6 @@
             this.lblCategory.TabIndex = 0;
             this.lblCategory.Text = "cate";
             // 
-            // btnAddtocart
-            // 
-            this.btnAddtocart.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnAddtocart.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnAddtocart.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnAddtocart.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnAddtocart.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.btnAddtocart.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnAddtocart.ForeColor = System.Drawing.Color.White;
-            this.btnAddtocart.Image = global::ComputerShop_Team6.Properties.Resources.add__2_;
-            this.btnAddtocart.Location = new System.Drawing.Point(137, 182);
-            this.btnAddtocart.Name = "btnAddtocart";
-            this.btnAddtocart.Size = new System.Drawing.Size(139, 45);
-            this.btnAddtocart.TabIndex = 8;
-            this.btnAddtocart.Text = "Add to Cart";
-            // 
             // pbProductPhoto
             // 
             this.pbProductPhoto.Location = new System.Drawing.Point(171, 18);
@@ -146,23 +143,6 @@
             this.pbProductPhoto.TabIndex = 7;
             this.pbProductPhoto.TabStop = false;
             // 
-            // btnDetail
-            // 
-            this.btnDetail.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnDetail.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnDetail.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnDetail.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnDetail.FillColor = System.Drawing.Color.Black;
-            this.btnDetail.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnDetail.ForeColor = System.Drawing.Color.White;
-            this.btnDetail.Image = global::ComputerShop_Team6.Properties.Resources.info__1_;
-            this.btnDetail.Location = new System.Drawing.Point(7, 182);
-            this.btnDetail.Name = "btnDetail";
-            this.btnDetail.Size = new System.Drawing.Size(121, 45);
-            this.btnDetail.TabIndex = 5;
-            this.btnDetail.Text = "Detail";
-            this.btnDetail.Click += new System.EventHandler(this.btnDetail_Click);
-            // 
             // ProductCard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 25F);
@@ -171,7 +151,7 @@
             this.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(6);
             this.Name = "ProductCard";
-            this.Size = new System.Drawing.Size(279, 235);
+            this.Size = new System.Drawing.Size(279, 250);
             this.pnShowProduct.ResumeLayout(false);
             this.pnShowProduct.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbProductPhoto)).EndInit();
@@ -190,6 +170,5 @@
         private System.Windows.Forms.Label lblCategory;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.PictureBox pbProductPhoto;
-        private Guna.UI2.WinForms.Guna2Button btnAddtocart;
     }
 }
