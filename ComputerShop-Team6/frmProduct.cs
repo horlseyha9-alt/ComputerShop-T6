@@ -9,7 +9,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Net.Mime.MediaTypeNames;
 
 namespace ComputerShop_Team6
 {
@@ -24,13 +23,11 @@ namespace ComputerShop_Team6
         {
             openFileDialog1.FileName = "";
             //openFileDialog1.Filter = "Image Files | *.png *.jpg *.jpeg *.bmp;";
-            //openFileDialog1.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp;*.webp)|*.png;*.JPG;*.JPEG;*.BMP;*.PNG;*.jpg;*.jpeg;*.bmp;*webp";
-            //openFileDialog1.FilterIndex = 4;
-            openFileDialog1.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp;*.webp)|*.png;*.jpg;*.jpeg;*.bmp;*.webp|All Files (*.*)|*.*";
-            openFileDialog1.FilterIndex = 1; ;
+            openFileDialog1.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp;*.webp)|*.png;*.JPG;*.JPEG;*.BMP;*.PNG;*.jpg;*.jpeg;*.bmp;*webp";
+            openFileDialog1.FilterIndex = 4;
             if (openFileDialog1.ShowDialog() == DialogResult.OK)
             {
-                pbProductPicture.Image = System.Drawing.Image.FromFile(openFileDialog1.FileName);
+                pbProductPicture.Image = Image.FromFile(openFileDialog1.FileName);
             }
         }
         private void Show_Category(int available)
@@ -309,7 +306,7 @@ namespace ComputerShop_Team6
             {
                 Byte[] img = (byte[])row.Cells[11].Value;
                 MemoryStream ms = new MemoryStream(img);
-                pbProductPicture.Image = System.Drawing.Image.FromStream(ms);
+                pbProductPicture.Image = Image.FromStream(ms);
             }
             txtProductId.Text = row.Cells[0].Value.ToString();
             txtSKU.Text = row.Cells[1].Value.ToString();
@@ -324,55 +321,9 @@ namespace ComputerShop_Team6
             btnDelete.Enabled = true;
             //btnAddNew.Text = "Cancel";
         }
-        private void dgviewStyle()
-        {
-            Color blue = Color.FromArgb(0, 102, 204);
-            Color text = Color.FromArgb(32, 39, 49);
-
-            BackColor = Color.FromArgb(245, 247, 250);
-            Font = new Font("Segoe UI", 11F);
-            ForeColor = text;
-            var grid = dgviewProduct;
-            grid.BackgroundColor = Color.White;
-            grid.BorderStyle = BorderStyle.None;
-            grid.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            grid.GridColor = Color.FromArgb(232, 236, 241);
-            grid.EnableHeadersVisualStyles = false;
-            grid.RowHeadersVisible = false;
-            grid.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            grid.MultiSelect = false;
-            grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-
-            grid.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            grid.ColumnHeadersHeightSizeMode =
-                DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            grid.ColumnHeadersHeight = 42;
-            grid.ColumnHeadersDefaultCellStyle.BackColor =
-                Color.FromArgb(241, 244, 248);
-            grid.ColumnHeadersDefaultCellStyle.ForeColor = text;
-            grid.ColumnHeadersDefaultCellStyle.Font =
-                new Font("Segoe UI", 10F, FontStyle.Bold);
-            grid.ColumnHeadersDefaultCellStyle.SelectionBackColor =
-                Color.FromArgb(241, 244, 248);
-            grid.ColumnHeadersDefaultCellStyle.SelectionForeColor = text;
-
-            grid.RowTemplate.Height = 40;
-            foreach (DataGridViewRow row in grid.Rows)
-                row.Height = 40;
-
-            grid.DefaultCellStyle.BackColor = Color.White;
-            grid.DefaultCellStyle.ForeColor = text;
-            grid.DefaultCellStyle.SelectionBackColor =
-                Color.FromArgb(225, 239, 255);
-            grid.DefaultCellStyle.SelectionForeColor = text;
-            grid.DefaultCellStyle.Padding = new Padding(8, 4, 8, 4);
-            grid.AlternatingRowsDefaultCellStyle.BackColor =
-                Color.FromArgb(249, 251, 253);
-        }
 
         private void frmProduct_Load(object sender, EventArgs e)
         {
-            dgviewStyle();
             ShowProduct(1);
             Show_Category(1);
             Show_Supplier();
