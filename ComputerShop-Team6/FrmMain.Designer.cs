@@ -59,9 +59,9 @@
             this.paMenu.Controls.Add(this.label1);
             this.paMenu.Dock = System.Windows.Forms.DockStyle.Left;
             this.paMenu.Location = new System.Drawing.Point(0, 0);
-            this.paMenu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.paMenu.Margin = new System.Windows.Forms.Padding(2);
             this.paMenu.Name = "paMenu";
-            this.paMenu.Size = new System.Drawing.Size(200, 615);
+            this.paMenu.Size = new System.Drawing.Size(203, 500);
             this.paMenu.TabIndex = 0;
             // 
             // btnSale
@@ -70,10 +70,10 @@
             this.btnSale.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnSale.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSale.ForeColor = System.Drawing.Color.White;
-            this.btnSale.Location = new System.Drawing.Point(7, 102);
-            this.btnSale.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSale.Location = new System.Drawing.Point(5, 83);
+            this.btnSale.Margin = new System.Windows.Forms.Padding(2);
             this.btnSale.Name = "btnSale";
-            this.btnSale.Size = new System.Drawing.Size(155, 41);
+            this.btnSale.Size = new System.Drawing.Size(116, 33);
             this.btnSale.TabIndex = 5;
             this.btnSale.Text = "New Sales";
             this.btnSale.UseVisualStyleBackColor = false;
@@ -85,8 +85,8 @@
             this.btnLogOut.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnLogOut.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLogOut.ForeColor = System.Drawing.Color.White;
-            this.btnLogOut.Location = new System.Drawing.Point(3, 487);
-            this.btnLogOut.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnLogOut.Location = new System.Drawing.Point(2, 396);
+            this.btnLogOut.Margin = new System.Windows.Forms.Padding(2);
             this.btnLogOut.Name = "btnLogOut";
             this.btnLogOut.Size = new System.Drawing.Size(157, 41);
             this.btnLogOut.TabIndex = 10;
@@ -99,8 +99,8 @@
             this.btnUser.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnUser.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnUser.ForeColor = System.Drawing.Color.White;
-            this.btnUser.Location = new System.Drawing.Point(5, 423);
-            this.btnUser.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnUser.Location = new System.Drawing.Point(4, 344);
+            this.btnUser.Margin = new System.Windows.Forms.Padding(2);
             this.btnUser.Name = "btnUser";
             this.btnUser.Size = new System.Drawing.Size(155, 41);
             this.btnUser.TabIndex = 9;
@@ -113,8 +113,8 @@
             this.btnEmployee.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnEmployee.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEmployee.ForeColor = System.Drawing.Color.White;
-            this.btnEmployee.Location = new System.Drawing.Point(5, 377);
-            this.btnEmployee.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnEmployee.Location = new System.Drawing.Point(4, 306);
+            this.btnEmployee.Margin = new System.Windows.Forms.Padding(2);
             this.btnEmployee.Name = "btnEmployee";
             this.btnEmployee.Size = new System.Drawing.Size(155, 41);
             this.btnEmployee.TabIndex = 8;
@@ -127,13 +127,14 @@
             this.btnCustomer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnCustomer.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCustomer.ForeColor = System.Drawing.Color.White;
-            this.btnCustomer.Location = new System.Drawing.Point(7, 284);
-            this.btnCustomer.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnCustomer.Location = new System.Drawing.Point(5, 231);
+            this.btnCustomer.Margin = new System.Windows.Forms.Padding(2);
             this.btnCustomer.Name = "btnCustomer";
             this.btnCustomer.Size = new System.Drawing.Size(155, 41);
             this.btnCustomer.TabIndex = 7;
             this.btnCustomer.Text = "Customer";
             this.btnCustomer.UseVisualStyleBackColor = false;
+            this.btnCustomer.Click += new System.EventHandler(this.btnCustomer_Click);
             // 
             // btnSaleDetail
             // 
@@ -141,13 +142,14 @@
             this.btnSaleDetail.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnSaleDetail.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSaleDetail.ForeColor = System.Drawing.Color.White;
-            this.btnSaleDetail.Location = new System.Drawing.Point(5, 330);
-            this.btnSaleDetail.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSaleDetail.Location = new System.Drawing.Point(4, 268);
+            this.btnSaleDetail.Margin = new System.Windows.Forms.Padding(2);
             this.btnSaleDetail.Name = "btnSaleDetail";
             this.btnSaleDetail.Size = new System.Drawing.Size(155, 41);
             this.btnSaleDetail.TabIndex = 6;
-            this.btnSaleDetail.Text = "Sale Detail";
+            this.btnSaleDetail.Text = "Stock ";
             this.btnSaleDetail.UseVisualStyleBackColor = false;
+            this.btnSaleDetail.Click += new System.EventHandler(this.btnSaleDetail_Click);
             // 
             // btnSupplier
             // 
@@ -155,13 +157,14 @@
             this.btnSupplier.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnSupplier.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSupplier.ForeColor = System.Drawing.Color.White;
-            this.btnSupplier.Location = new System.Drawing.Point(7, 239);
-            this.btnSupplier.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSupplier.Location = new System.Drawing.Point(5, 194);
+            this.btnSupplier.Margin = new System.Windows.Forms.Padding(2);
             this.btnSupplier.Name = "btnSupplier";
             this.btnSupplier.Size = new System.Drawing.Size(155, 41);
             this.btnSupplier.TabIndex = 4;
             this.btnSupplier.Text = "Supplier";
             this.btnSupplier.UseVisualStyleBackColor = false;
+            this.btnSupplier.Click += new System.EventHandler(this.btnSupplier_Click);
             // 
             // btnCategory
             // 
@@ -169,8 +172,8 @@
             this.btnCategory.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnCategory.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCategory.ForeColor = System.Drawing.Color.White;
-            this.btnCategory.Location = new System.Drawing.Point(7, 193);
-            this.btnCategory.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnCategory.Location = new System.Drawing.Point(5, 157);
+            this.btnCategory.Margin = new System.Windows.Forms.Padding(2);
             this.btnCategory.Name = "btnCategory";
             this.btnCategory.Size = new System.Drawing.Size(155, 41);
             this.btnCategory.TabIndex = 3;
@@ -184,8 +187,8 @@
             this.btnProduct.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnProduct.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnProduct.ForeColor = System.Drawing.Color.White;
-            this.btnProduct.Location = new System.Drawing.Point(7, 148);
-            this.btnProduct.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnProduct.Location = new System.Drawing.Point(5, 120);
+            this.btnProduct.Margin = new System.Windows.Forms.Padding(2);
             this.btnProduct.Name = "btnProduct";
             this.btnProduct.Size = new System.Drawing.Size(155, 41);
             this.btnProduct.TabIndex = 2;
@@ -199,8 +202,8 @@
             this.btnDeshbord.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnDeshbord.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDeshbord.ForeColor = System.Drawing.Color.White;
-            this.btnDeshbord.Location = new System.Drawing.Point(7, 57);
-            this.btnDeshbord.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnDeshbord.Location = new System.Drawing.Point(5, 46);
+            this.btnDeshbord.Margin = new System.Windows.Forms.Padding(2);
             this.btnDeshbord.Name = "btnDeshbord";
             this.btnDeshbord.Size = new System.Drawing.Size(155, 41);
             this.btnDeshbord.TabIndex = 1;
@@ -221,10 +224,10 @@
             // paMain
             // 
             this.paMain.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.paMain.Location = new System.Drawing.Point(200, 0);
-            this.paMain.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.paMain.Location = new System.Drawing.Point(203, 0);
+            this.paMain.Margin = new System.Windows.Forms.Padding(2);
             this.paMain.Name = "paMain";
-            this.paMain.Size = new System.Drawing.Size(1203, 615);
+            this.paMain.Size = new System.Drawing.Size(849, 500);
             this.paMain.TabIndex = 1;
             // 
             // FrmMain
@@ -234,7 +237,7 @@
             this.ClientSize = new System.Drawing.Size(1403, 615);
             this.Controls.Add(this.paMain);
             this.Controls.Add(this.paMenu);
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FrmMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmMain";
