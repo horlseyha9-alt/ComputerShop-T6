@@ -48,20 +48,18 @@
             // txtUserID
             // 
             this.txtUserID.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtUserID.Location = new System.Drawing.Point(157, 96);
-            this.txtUserID.Margin = new System.Windows.Forms.Padding(4);
+            this.txtUserID.Location = new System.Drawing.Point(118, 78);
             this.txtUserID.Name = "txtUserID";
-            this.txtUserID.Size = new System.Drawing.Size(276, 35);
+            this.txtUserID.Size = new System.Drawing.Size(208, 29);
             this.txtUserID.TabIndex = 0;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(27, 101);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(20, 82);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(82, 27);
+            this.label1.Size = new System.Drawing.Size(66, 21);
             this.label1.TabIndex = 1;
             this.label1.Text = "User Id";
             // 
@@ -69,10 +67,9 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Times New Roman", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(492, 11);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(369, 9);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(153, 38);
+            this.label2.Size = new System.Drawing.Size(124, 31);
             this.label2.TabIndex = 2;
             this.label2.Text = "User Add";
             // 
@@ -80,51 +77,46 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(27, 144);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(20, 117);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(119, 27);
+            this.label3.Size = new System.Drawing.Size(93, 21);
             this.label3.TabIndex = 4;
             this.label3.Text = "User Name";
             // 
             // txtUserName
             // 
             this.txtUserName.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtUserName.Location = new System.Drawing.Point(157, 139);
-            this.txtUserName.Margin = new System.Windows.Forms.Padding(4);
+            this.txtUserName.Location = new System.Drawing.Point(118, 113);
             this.txtUserName.Name = "txtUserName";
-            this.txtUserName.Size = new System.Drawing.Size(276, 35);
+            this.txtUserName.Size = new System.Drawing.Size(208, 29);
             this.txtUserName.TabIndex = 3;
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(495, 101);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(371, 82);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(104, 27);
+            this.label4.Size = new System.Drawing.Size(84, 21);
             this.label4.TabIndex = 6;
             this.label4.Text = "Password";
             // 
             // txtPassword
             // 
             this.txtPassword.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPassword.Location = new System.Drawing.Point(625, 96);
-            this.txtPassword.Margin = new System.Windows.Forms.Padding(4);
+            this.txtPassword.Location = new System.Drawing.Point(469, 78);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';
-            this.txtPassword.Size = new System.Drawing.Size(276, 35);
+            this.txtPassword.Size = new System.Drawing.Size(208, 29);
             this.txtPassword.TabIndex = 5;
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(495, 151);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Location = new System.Drawing.Point(371, 123);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(109, 27);
+            this.label5.Size = new System.Drawing.Size(88, 21);
             this.label5.TabIndex = 8;
             this.label5.Text = "User Type";
             // 
@@ -136,10 +128,9 @@
             "Admin",
             "Sale",
             "Stock"});
-            this.cbRole.Location = new System.Drawing.Point(625, 146);
-            this.cbRole.Margin = new System.Windows.Forms.Padding(4);
+            this.cbRole.Location = new System.Drawing.Point(469, 119);
             this.cbRole.Name = "cbRole";
-            this.cbRole.Size = new System.Drawing.Size(276, 35);
+            this.cbRole.Size = new System.Drawing.Size(208, 29);
             this.cbRole.TabIndex = 9;
             // 
             // btnAddNew
@@ -148,10 +139,9 @@
             this.btnAddNew.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnAddNew.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAddNew.ForeColor = System.Drawing.Color.White;
-            this.btnAddNew.Location = new System.Drawing.Point(927, 75);
-            this.btnAddNew.Margin = new System.Windows.Forms.Padding(4);
+            this.btnAddNew.Location = new System.Drawing.Point(695, 61);
             this.btnAddNew.Name = "btnAddNew";
-            this.btnAddNew.Size = new System.Drawing.Size(213, 44);
+            this.btnAddNew.Size = new System.Drawing.Size(160, 36);
             this.btnAddNew.TabIndex = 10;
             this.btnAddNew.Text = "Add New";
             this.btnAddNew.UseVisualStyleBackColor = false;
@@ -163,10 +153,9 @@
             this.btnUpdate.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnUpdate.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnUpdate.ForeColor = System.Drawing.Color.White;
-            this.btnUpdate.Location = new System.Drawing.Point(927, 127);
-            this.btnUpdate.Margin = new System.Windows.Forms.Padding(4);
+            this.btnUpdate.Location = new System.Drawing.Point(695, 103);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(213, 44);
+            this.btnUpdate.Size = new System.Drawing.Size(160, 36);
             this.btnUpdate.TabIndex = 11;
             this.btnUpdate.Text = "Update";
             this.btnUpdate.UseVisualStyleBackColor = false;
@@ -178,10 +167,9 @@
             this.btnDelete.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnDelete.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDelete.ForeColor = System.Drawing.Color.White;
-            this.btnDelete.Location = new System.Drawing.Point(927, 178);
-            this.btnDelete.Margin = new System.Windows.Forms.Padding(4);
+            this.btnDelete.Location = new System.Drawing.Point(695, 145);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(213, 44);
+            this.btnDelete.Size = new System.Drawing.Size(160, 36);
             this.btnDelete.TabIndex = 12;
             this.btnDelete.Text = "Delete";
             this.btnDelete.UseVisualStyleBackColor = false;
@@ -195,13 +183,12 @@
             this.dgUser.AllowUserToResizeRows = false;
             this.dgUser.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgUser.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgUser.Location = new System.Drawing.Point(16, 245);
-            this.dgUser.Margin = new System.Windows.Forms.Padding(4);
+            this.dgUser.Location = new System.Drawing.Point(12, 199);
             this.dgUser.Name = "dgUser";
             this.dgUser.ReadOnly = true;
             this.dgUser.RowHeadersWidth = 51;
             this.dgUser.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgUser.Size = new System.Drawing.Size(1149, 239);
+            this.dgUser.Size = new System.Drawing.Size(862, 194);
             this.dgUser.TabIndex = 13;
             this.dgUser.CellMouseClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgUser_CellMouseClick);
             // 
@@ -209,19 +196,18 @@
             // 
             this.chbStatus.AutoSize = true;
             this.chbStatus.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chbStatus.Location = new System.Drawing.Point(816, 194);
-            this.chbStatus.Margin = new System.Windows.Forms.Padding(4);
+            this.chbStatus.Location = new System.Drawing.Point(612, 158);
             this.chbStatus.Name = "chbStatus";
-            this.chbStatus.Size = new System.Drawing.Size(79, 26);
+            this.chbStatus.Size = new System.Drawing.Size(65, 23);
             this.chbStatus.TabIndex = 14;
             this.chbStatus.Text = "Status";
             this.chbStatus.UseVisualStyleBackColor = true;
             // 
             // frmUser
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1181, 498);
+            this.ClientSize = new System.Drawing.Size(886, 405);
             this.Controls.Add(this.chbStatus);
             this.Controls.Add(this.dgUser);
             this.Controls.Add(this.btnDelete);
@@ -236,7 +222,8 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.txtUserID);
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "frmUser";
             this.Text = "frmUser";
             this.Load += new System.EventHandler(this.frmUser_Load);

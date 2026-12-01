@@ -47,7 +47,7 @@
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(63, 176);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(137, 33);
+            this.label1.Size = new System.Drawing.Size(109, 25);
             this.label1.TabIndex = 0;
             this.label1.Text = "CategoryId";
             // 
@@ -57,7 +57,7 @@
             this.txtCategoryID.Location = new System.Drawing.Point(256, 174);
             this.txtCategoryID.Name = "txtCategoryID";
             this.txtCategoryID.ReadOnly = true;
-            this.txtCategoryID.Size = new System.Drawing.Size(378, 39);
+            this.txtCategoryID.Size = new System.Drawing.Size(378, 32);
             this.txtCategoryID.TabIndex = 1;
             // 
             // txtCategoryName
@@ -65,7 +65,7 @@
             this.txtCategoryName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtCategoryName.Location = new System.Drawing.Point(256, 241);
             this.txtCategoryName.Name = "txtCategoryName";
-            this.txtCategoryName.Size = new System.Drawing.Size(378, 39);
+            this.txtCategoryName.Size = new System.Drawing.Size(378, 32);
             this.txtCategoryName.TabIndex = 3;
             // 
             // label2
@@ -73,7 +73,7 @@
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(63, 243);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(179, 33);
+            this.label2.Size = new System.Drawing.Size(144, 25);
             this.label2.TabIndex = 2;
             this.label2.Text = "CategoryName";
             // 
@@ -82,7 +82,7 @@
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(63, 313);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(118, 33);
+            this.label3.Size = new System.Drawing.Size(96, 25);
             this.label3.TabIndex = 4;
             this.label3.Text = "Available";
             // 
@@ -91,7 +91,7 @@
             this.chkAvailable.AutoSize = true;
             this.chkAvailable.Location = new System.Drawing.Point(256, 313);
             this.chkAvailable.Name = "chkAvailable";
-            this.chkAvailable.Size = new System.Drawing.Size(108, 37);
+            this.chkAvailable.Size = new System.Drawing.Size(90, 29);
             this.chkAvailable.TabIndex = 5;
             this.chkAvailable.Text = "Active";
             this.chkAvailable.UseVisualStyleBackColor = true;
@@ -132,7 +132,7 @@
             this.label4.Font = new System.Drawing.Font("Times New Roman", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.Location = new System.Drawing.Point(342, 54);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(282, 45);
+            this.label4.Size = new System.Drawing.Size(225, 36);
             this.label4.TabIndex = 9;
             this.label4.Text = "Category Form";
             // 
@@ -154,7 +154,7 @@
             // 
             // frmCategory
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 31F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(928, 754);
             this.Controls.Add(this.dgvCategory);
@@ -169,6 +169,7 @@
             this.Controls.Add(this.txtCategoryID);
             this.Controls.Add(this.label1);
             this.Font = new System.Drawing.Font("Times New Roman", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(6);
             this.Name = "frmCategory";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
