@@ -88,7 +88,7 @@
             this.btnLogOut.Location = new System.Drawing.Point(2, 396);
             this.btnLogOut.Margin = new System.Windows.Forms.Padding(2);
             this.btnLogOut.Name = "btnLogOut";
-            this.btnLogOut.Size = new System.Drawing.Size(118, 33);
+            this.btnLogOut.Size = new System.Drawing.Size(157, 41);
             this.btnLogOut.TabIndex = 10;
             this.btnLogOut.Text = "Log Out";
             this.btnLogOut.UseVisualStyleBackColor = false;
@@ -102,7 +102,7 @@
             this.btnUser.Location = new System.Drawing.Point(4, 344);
             this.btnUser.Margin = new System.Windows.Forms.Padding(2);
             this.btnUser.Name = "btnUser";
-            this.btnUser.Size = new System.Drawing.Size(116, 33);
+            this.btnUser.Size = new System.Drawing.Size(155, 41);
             this.btnUser.TabIndex = 9;
             this.btnUser.Text = "User";
             this.btnUser.UseVisualStyleBackColor = false;
@@ -116,7 +116,7 @@
             this.btnEmployee.Location = new System.Drawing.Point(4, 306);
             this.btnEmployee.Margin = new System.Windows.Forms.Padding(2);
             this.btnEmployee.Name = "btnEmployee";
-            this.btnEmployee.Size = new System.Drawing.Size(116, 33);
+            this.btnEmployee.Size = new System.Drawing.Size(155, 41);
             this.btnEmployee.TabIndex = 8;
             this.btnEmployee.Text = "Employee";
             this.btnEmployee.UseVisualStyleBackColor = false;
@@ -130,7 +130,7 @@
             this.btnCustomer.Location = new System.Drawing.Point(5, 231);
             this.btnCustomer.Margin = new System.Windows.Forms.Padding(2);
             this.btnCustomer.Name = "btnCustomer";
-            this.btnCustomer.Size = new System.Drawing.Size(116, 33);
+            this.btnCustomer.Size = new System.Drawing.Size(155, 41);
             this.btnCustomer.TabIndex = 7;
             this.btnCustomer.Text = "Customer";
             this.btnCustomer.UseVisualStyleBackColor = false;
@@ -145,7 +145,7 @@
             this.btnSaleDetail.Location = new System.Drawing.Point(4, 268);
             this.btnSaleDetail.Margin = new System.Windows.Forms.Padding(2);
             this.btnSaleDetail.Name = "btnSaleDetail";
-            this.btnSaleDetail.Size = new System.Drawing.Size(116, 33);
+            this.btnSaleDetail.Size = new System.Drawing.Size(155, 41);
             this.btnSaleDetail.TabIndex = 6;
             this.btnSaleDetail.Text = "Stock ";
             this.btnSaleDetail.UseVisualStyleBackColor = false;
@@ -160,7 +160,7 @@
             this.btnSupplier.Location = new System.Drawing.Point(5, 194);
             this.btnSupplier.Margin = new System.Windows.Forms.Padding(2);
             this.btnSupplier.Name = "btnSupplier";
-            this.btnSupplier.Size = new System.Drawing.Size(116, 33);
+            this.btnSupplier.Size = new System.Drawing.Size(155, 41);
             this.btnSupplier.TabIndex = 4;
             this.btnSupplier.Text = "Supplier";
             this.btnSupplier.UseVisualStyleBackColor = false;
@@ -175,7 +175,7 @@
             this.btnCategory.Location = new System.Drawing.Point(5, 157);
             this.btnCategory.Margin = new System.Windows.Forms.Padding(2);
             this.btnCategory.Name = "btnCategory";
-            this.btnCategory.Size = new System.Drawing.Size(116, 33);
+            this.btnCategory.Size = new System.Drawing.Size(155, 41);
             this.btnCategory.TabIndex = 3;
             this.btnCategory.Text = "Category";
             this.btnCategory.UseVisualStyleBackColor = false;
@@ -190,7 +190,7 @@
             this.btnProduct.Location = new System.Drawing.Point(5, 120);
             this.btnProduct.Margin = new System.Windows.Forms.Padding(2);
             this.btnProduct.Name = "btnProduct";
-            this.btnProduct.Size = new System.Drawing.Size(116, 33);
+            this.btnProduct.Size = new System.Drawing.Size(155, 41);
             this.btnProduct.TabIndex = 2;
             this.btnProduct.Text = "Product";
             this.btnProduct.UseVisualStyleBackColor = false;
@@ -205,7 +205,7 @@
             this.btnDeshbord.Location = new System.Drawing.Point(5, 46);
             this.btnDeshbord.Margin = new System.Windows.Forms.Padding(2);
             this.btnDeshbord.Name = "btnDeshbord";
-            this.btnDeshbord.Size = new System.Drawing.Size(116, 33);
+            this.btnDeshbord.Size = new System.Drawing.Size(155, 41);
             this.btnDeshbord.TabIndex = 1;
             this.btnDeshbord.Text = "Deshboard";
             this.btnDeshbord.UseVisualStyleBackColor = false;
@@ -215,10 +215,9 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Times New Roman", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Magenta;
-            this.label1.Location = new System.Drawing.Point(0, 9);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Location = new System.Drawing.Point(0, 11);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(149, 25);
+            this.label1.Size = new System.Drawing.Size(190, 33);
             this.label1.TabIndex = 0;
             this.label1.Text = "Computer Shop";
             // 
@@ -233,9 +232,9 @@
             // 
             // FrmMain
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1052, 500);
+            this.ClientSize = new System.Drawing.Size(1403, 615);
             this.Controls.Add(this.paMain);
             this.Controls.Add(this.paMenu);
             this.Margin = new System.Windows.Forms.Padding(2);
