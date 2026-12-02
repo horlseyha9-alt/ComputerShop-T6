@@ -14,15 +14,40 @@ namespace ComputerShop_Team6
     public partial class frmUser : Form
     {
         SqlConnection conn = DbConnection.GetSqlConnection();
+        Functions fn = new Functions();
         public frmUser()
         {
             InitializeComponent();
         }
+        private void ApplyModernFormTheme()
+        {
+            this.BackColor = Color.FromArgb(243, 244, 246); // #F3F4F6 light canvas
 
+            fn.ApplyModernLabels(this);
+            fn.ApplyModernInputs(this);
+            fn.ApplyModernDgvStyle(dgUser);
+
+            StyleActionButton(btnAddNew, Color.FromArgb(0, 102, 204));      // Blue: Add New
+            StyleActionButton(btnUpdate, Color.FromArgb(16, 185, 129));  // Green: Update
+            StyleActionButton(btnDelete, Color.FromArgb(239, 68, 68));   // Red: Delete
+            //StyleActionButton(btnBrowe, Color.FromArgb(239, 246, 255), Color.FromArgb(0, 102, 204));
+        }
+        private void StyleActionButton(Button btn, Color backColor, Color? foreColor = null)
+        {
+            if (btn == null) return;
+
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.BackColor = backColor;
+            btn.ForeColor = foreColor ?? Color.White;
+            btn.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btn.Cursor = Cursors.Hand;
+        }
         private void frmUser_Load(object sender, EventArgs e)
         {
             txtUserID.Enabled = false;
             ShowUser();
+            ApplyModernFormTheme();
         }
         private void ShowUser()
         {
