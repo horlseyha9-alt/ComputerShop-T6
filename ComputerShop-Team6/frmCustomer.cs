@@ -24,14 +24,37 @@ namespace ComputerShop_Team6
             btndelete.Enabled = false;
             btnupdate.Enabled = false;
 
-            dgvcustomer.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvcustomer.MultiSelect = false;
-            dgvcustomer.ReadOnly = true;
-            dgvcustomer.AllowUserToAddRows = false;
-
+            //dgvcustomer.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            //dgvcustomer.MultiSelect = false;
+            //dgvcustomer.ReadOnly = true;
+            //dgvcustomer.AllowUserToAddRows = false;
+            ApplyModernFormTheme();
             LoadCustomer();
         }
+        private void ApplyModernFormTheme()
+        {
+            this.BackColor = Color.FromArgb(243, 244, 246); // #F3F4F6 light canvas
 
+            myfunction.ApplyModernLabels(this);
+            myfunction.ApplyModernInputs(this);
+            myfunction.ApplyModernDgvStyle(dgvcustomer);
+
+            StyleActionButton(btnaddnew, Color.FromArgb(0, 102, 204));      // Blue: Add New
+            StyleActionButton(btnupdate, Color.FromArgb(16, 185, 129));  // Green: Update
+            StyleActionButton(btndelete, Color.FromArgb(239, 68, 68));   // Red: Delete
+           // StyleActionButton(btnbrowse, Color.FromArgb(239, 246, 255), Color.FromArgb(0, 102, 204));
+        }
+        private void StyleActionButton(Button btn, Color backColor, Color? foreColor = null)
+        {
+            if (btn == null) return;
+
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.BackColor = backColor;
+            btn.ForeColor = foreColor ?? Color.White;
+            btn.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btn.Cursor = Cursors.Hand;
+        }
         private void btnaddnew_Click(object sender, EventArgs e)
         {
             if (btnaddnew.Text == "Add New")
@@ -122,6 +145,11 @@ namespace ComputerShop_Team6
             btnupdate.Text = "Update";
             btnupdate.Enabled = true;
             btndelete.Enabled = true;
+        }
+
+        private void btndelete_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

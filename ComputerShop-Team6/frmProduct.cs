@@ -14,9 +14,12 @@ namespace ComputerShop_Team6
 {
     public partial class frmProduct : Form
     {
+        Functions fn = new Functions();
+
         public frmProduct()
         {
             InitializeComponent();
+            
         }
         SqlConnection conn = DbConnection.GetSqlConnection();
         private void btnBrowe_Click(object sender, EventArgs e)
@@ -79,6 +82,7 @@ namespace ComputerShop_Team6
             dgviewProduct.Columns[7].Visible = false;
             dgviewProduct.Columns[11].Visible = false;
             dgviewProduct.ClearSelection();
+           
         }
         private void chkActive_CheckedChanged(object sender, EventArgs e)
         {
@@ -321,7 +325,30 @@ namespace ComputerShop_Team6
             btnDelete.Enabled = true;
             //btnAddNew.Text = "Cancel";
         }
+        private void ApplyModernFormTheme()
+        {
+            this.BackColor = Color.FromArgb(243, 244, 246); // #F3F4F6 light canvas
 
+            fn.ApplyModernLabels(this);
+            fn.ApplyModernInputs(this);
+            fn.ApplyModernDgvStyle(dgviewProduct);
+
+            StyleActionButton(btnAddNew, Color.FromArgb(0, 102, 204));      // Blue: Add New
+            StyleActionButton(btnUpdate, Color.FromArgb(16, 185, 129));  // Green: Update
+            StyleActionButton(btnDelete, Color.FromArgb(239, 68, 68));   // Red: Delete
+            StyleActionButton(btnBrowe, Color.FromArgb(239, 246, 255), Color.FromArgb(0, 102, 204));
+        }
+        private void StyleActionButton(Button btn, Color backColor, Color? foreColor = null)
+        {
+            if (btn == null) return;
+
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.BackColor = backColor;
+            btn.ForeColor = foreColor ?? Color.White;
+            btn.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btn.Cursor = Cursors.Hand;
+        }
         private void frmProduct_Load(object sender, EventArgs e)
         {
             ShowProduct(1);
@@ -330,6 +357,7 @@ namespace ComputerShop_Team6
             txtProductId.Visible = false;
             txtUnitPrice.Text = 0.ToString();
             txtQtyInStock.Text = 0.ToString();
+            ApplyModernFormTheme();
         }
     }
 }

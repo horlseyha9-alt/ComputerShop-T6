@@ -13,15 +13,44 @@ namespace ComputerShop_Team6
 {
     public partial class frmCategory : Form
     {
+        Functions fn = new Functions();
+        MainForm main = new MainForm();
         public frmCategory()
         {
             InitializeComponent();
         }
+        private void ApplyModernFormTheme()
+        {
+            this.BackColor = Color.FromArgb(243, 244, 246); // #F3F4F6 light canvas
 
+            fn.ApplyModernLabels(this);
+            fn.ApplyModernInputs(this);
+            fn.ApplyModernDgvStyle(dgvCategory);
+
+            StyleActionButton(btnAddUpdate, Color.FromArgb(0, 102, 204));      // Blue: Add New
+            StyleActionButton(btnUpdate, Color.FromArgb(16, 185, 129));  // Green: Update
+            StyleActionButton(btnDeleteClear, Color.FromArgb(239, 68, 68));   // Red: Delete
+           // StyleActionButton(btnBrowe, Color.FromArgb(239, 246, 255), Color.FromArgb(0, 102, 204));
+        }
+        private void StyleActionButton(Button btn, Color backColor, Color? foreColor = null)
+        {
+            if (btn == null) return;
+
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.BackColor = backColor;
+            btn.ForeColor = foreColor ?? Color.White;
+            btn.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btn.Cursor = Cursors.Hand;
+            btn.Dock = DockStyle.None;
+        }
         private void frmCategory_Load(object sender, EventArgs e)
         {
             LoadDataToGrid();
             ClearFields();
+            ApplyModernFormTheme();
+          
+
         }
         private void LoadDataToGrid()
         {

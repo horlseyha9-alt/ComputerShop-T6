@@ -13,6 +13,7 @@ namespace ComputerShop_Team6
 {
     public partial class MainForm : Form
     {
+        Functions fn = new Functions();
         public MainForm()
         {
             InitializeComponent();
@@ -62,6 +63,7 @@ namespace ComputerShop_Team6
         {
             OpenForm(new frmCategory());
             SetActiveButton(btnCategory);
+           
         }
 
         private void btnStock_Click(object sender, EventArgs e)
