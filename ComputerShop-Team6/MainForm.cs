@@ -155,5 +155,11 @@ namespace ComputerShop_Team6
             OpenForm(new frmDashboard());
             SetActiveButton(btnDashboard);
         }
+
+        private void btnEmployee_Click(object sender, EventArgs e)
+        {
+            OpenForm(new frm_employee());
+            SetActiveButton(btnEmployee);
+        }
     }
 }

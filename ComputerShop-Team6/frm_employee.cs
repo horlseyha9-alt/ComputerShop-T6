@@ -10,7 +10,8 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Web.UI;
 using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+//using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+//using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace ComputerShop_Team6
 {
@@ -33,8 +34,32 @@ namespace ComputerShop_Team6
             photocolumn.ImageLayout = DataGridViewImageCellLayout.Zoom;
             dgemployee.ContextMenuStrip = null;
             ckstatus.Checked = true;
+            ApplyModernFormTheme();
         }
+        private void ApplyModernFormTheme()
+        {
+            this.BackColor = Color.FromArgb(243, 244, 246); // #F3F4F6 light canvas
 
+            myfunction.ApplyModernLabels(this);
+            myfunction.ApplyModernInputs(this);
+            myfunction.ApplyModernDgvStyle(dgemployee);
+
+            StyleActionButton(btnaddnew, Color.FromArgb(0, 102, 204));      // Blue: Add New
+            StyleActionButton(btnupdate, Color.FromArgb(16, 185, 129));  // Green: Update
+            StyleActionButton(btndelete, Color.FromArgb(239, 68, 68));   // Red: Delete
+            StyleActionButton(btnbrowe, Color.FromArgb(239, 246, 255), Color.FromArgb(0, 102, 204));
+        }
+        private void StyleActionButton(Button btn, Color backColor, Color? foreColor = null)
+        {
+            if (btn == null) return;
+
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.BackColor = backColor;
+            btn.ForeColor = foreColor ?? Color.White;
+            btn.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btn.Cursor = Cursors.Hand;
+        }
         private void txtphonenumber_TextChanged(object sender, EventArgs e)
         {
 
