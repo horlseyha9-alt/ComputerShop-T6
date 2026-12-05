@@ -331,7 +331,7 @@
             // pbemployee
             // 
             this.pbemployee.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbemployee.Image = global::ComputerShop_Team6.Properties.Resources.Image_Upload_Icon_Photo_Upload_Icon__Photo_Icons__Upload_Icons__Object_PNG_and_Vector_with_Transparent_Background_for_Free_Download;
+            //this.pbemployee.Image = global::ComputerShop_Team6.Properties.Resources.Image_Upload_Icon_Photo_Upload_Icon__Photo_Icons__Upload_Icons__Object_PNG_and_Vector_with_Transparent_Background_for_Free_Download;
             this.pbemployee.Location = new System.Drawing.Point(1337, 46);
             this.pbemployee.Name = "pbemployee";
             this.pbemployee.Size = new System.Drawing.Size(158, 193);
