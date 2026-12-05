@@ -83,6 +83,17 @@ namespace ComputerShop_Team6.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Image_Upload_Icon_Photo_Upload_Icon__Photo_Icons__Upload_Icons__Object_PNG_and_Vector_with_Transparent_Background_for_Free_Download {
+            get {
+                object obj = ResourceManager.GetObject("Image Upload Icon Photo Upload Icon, Photo Icons, Upload Icons, Object PNG and Ve" +
+                        "ctor with Transparent Background for Free Download", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_close_40 {
             get {
                 object obj = ResourceManager.GetObject("icons8-close-40", resourceCulture);

@@ -15,7 +15,7 @@ namespace ComputerShop_Team6
         {
             foreach (Control control in parent.Controls)
             {
-                if (control is TextBox || control is ComboBox)
+                if (control is TextBox || control is ComboBox || control is DateTimePicker)
                 {
                     control.Enabled = true;
                 }
@@ -30,7 +30,7 @@ namespace ComputerShop_Team6
         {
             foreach (Control control in parent.Controls)
             {
-                if (control is TextBox || control is ComboBox)
+                if (control is TextBox || control is ComboBox || control is DateTimePicker)
                 {
                     control.Enabled = false;
                 }
@@ -45,13 +45,21 @@ namespace ComputerShop_Team6
         {
             foreach (Control control in parent.Controls)
             {
-                if (control is TextBox textBox)
+                if (control is TextBox textBox )
                 {
                     textBox.Clear();
                 }
                 else if (control is ComboBox comboBox)
                 {
                     comboBox.SelectedIndex = -1;
+                }
+                else if (control is DateTimePicker dateTimePicker)
+                {
+                    dateTimePicker.Value = DateTime.Now;
+                }
+                else if (control is NumericUpDown numericUpDown)
+                {
+                    numericUpDown.Value = 0;
                 }
             }
         }
