@@ -103,6 +103,7 @@
             this.btnLogout.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnLogout.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
             // 
             // btnUser
             // 
@@ -331,16 +332,16 @@
             this.toolStripStatusLabel3,
             this.lblShowUserType,
             this.lblShowDateTime});
-            this.statusStrip1.Location = new System.Drawing.Point(0, 824);
+            this.statusStrip1.Location = new System.Drawing.Point(0, 820);
             this.statusStrip1.Name = "statusStrip1";
-            this.statusStrip1.Size = new System.Drawing.Size(1467, 22);
+            this.statusStrip1.Size = new System.Drawing.Size(1467, 26);
             this.statusStrip1.TabIndex = 5;
             this.statusStrip1.Text = "statusStrip1";
             // 
             // toolStripStatusLabel1
             // 
             this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
-            this.toolStripStatusLabel1.Size = new System.Drawing.Size(60, 17);
+            this.toolStripStatusLabel1.Size = new System.Drawing.Size(75, 20);
             this.toolStripStatusLabel1.Text = "Username";
             // 
             // toolStripStatusLabel2
@@ -348,13 +349,13 @@
             this.toolStripStatusLabel2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.toolStripStatusLabel2.ForeColor = System.Drawing.Color.Blue;
             this.toolStripStatusLabel2.Name = "toolStripStatusLabel2";
-            this.toolStripStatusLabel2.Size = new System.Drawing.Size(93, 17);
+            this.toolStripStatusLabel2.Size = new System.Drawing.Size(116, 20);
             this.toolStripStatusLabel2.Text = "Showusername";
             // 
             // toolStripStatusLabel3
             // 
             this.toolStripStatusLabel3.Name = "toolStripStatusLabel3";
-            this.toolStripStatusLabel3.Size = new System.Drawing.Size(53, 17);
+            this.toolStripStatusLabel3.Size = new System.Drawing.Size(67, 20);
             this.toolStripStatusLabel3.Text = "Usertype";
             // 
             // lblShowUserType
@@ -362,7 +363,7 @@
             this.lblShowUserType.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblShowUserType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
             this.lblShowUserType.Name = "lblShowUserType";
-            this.lblShowUserType.Size = new System.Drawing.Size(90, 17);
+            this.lblShowUserType.Size = new System.Drawing.Size(112, 20);
             this.lblShowUserType.Text = "ShowUserType";
             // 
             // lblShowDateTime
@@ -370,12 +371,12 @@
             this.lblShowDateTime.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblShowDateTime.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.lblShowDateTime.Name = "lblShowDateTime";
-            this.lblShowDateTime.Size = new System.Drawing.Size(93, 17);
+            this.lblShowDateTime.Size = new System.Drawing.Size(115, 20);
             this.lblShowDateTime.Text = "ShowDateTime";
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 21F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1467, 846);
@@ -388,6 +389,7 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "MainForm";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.Load += new System.EventHandler(this.MainForm_Load);
             this.panelLeft.ResumeLayout(false);
             this.statusStrip1.ResumeLayout(false);
             this.statusStrip1.PerformLayout();

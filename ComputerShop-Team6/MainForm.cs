@@ -94,5 +94,18 @@ namespace ComputerShop_Team6
             OpenForm(new frmUser());
             SetActiveButton(btnUser);
         }
+
+        private void MainForm_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            View.frmLogin mylogin = new View.frmLogin();
+            mylogin.Show();
+
+        }
     }
 }
