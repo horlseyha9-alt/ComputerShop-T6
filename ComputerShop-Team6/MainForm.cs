@@ -19,7 +19,7 @@ namespace ComputerShop_Team6
             InitializeComponent();
         }
         
-        private void OpenForm(Form frm)
+       public void OpenForm(Form frm)
         {
             panelShow.Controls.Clear();
             frm.TopLevel = false;
@@ -27,7 +27,7 @@ namespace ComputerShop_Team6
             panelShow.Controls.Add(frm);
             frm.Show();
         }
-        private void SetActiveButton(IconButton btn)
+        public void SetActiveButton(IconButton btn)
         {
             foreach (Control ctrl in panelLeft.Controls)
             {
@@ -53,10 +53,15 @@ namespace ComputerShop_Team6
             OpenForm(new frmProduct());
             SetActiveButton(btnProduct);
         }
-
-        private void btnInvoice_Click(object sender, EventArgs e)
+        public void NavigateToSaleInvoice()
         {
-
+            btnInvoice.PerformClick();
+        }
+        public void btnInvoice_Click(object sender, EventArgs e)
+        {
+            
+            OpenForm(new frmSaleInvoice());
+            SetActiveButton(btnInvoice);
         }
 
         private void btnCategory_Click(object sender, EventArgs e)
