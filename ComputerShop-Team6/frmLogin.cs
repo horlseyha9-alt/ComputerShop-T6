@@ -20,7 +20,7 @@ namespace ComputerShop_Team6
 
         private void frmLogin_Load(object sender, EventArgs e)
         {
-            MessageBox.Show("Welcome to Computer Shop Management System. Please login to continue.", "Welcome", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            //MessageBox.Show("Welcome to Computer Shop Management System. Please login to continue.", "Welcome", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -46,10 +46,19 @@ namespace ComputerShop_Team6
                     DataTable dt = new DataTable();
 
                     adapter.Fill(dt);
-
+                    if (dt.Rows.Count > 0)
+                    {
+                        UserDetail.UserId = Convert.ToInt32(dt.Rows[0]
+                        ["EmpId"]);
+                        UserDetail.UserName = dt.Rows[0]["Username"].ToString();
+                        UserDetail.UserType = dt.Rows[0]["Role"].ToString();
+                        this.Hide();
+                        MainForm mydashboard = new MainForm();
+                        mydashboard.Show();
+                    }
                     if (dt.Rows.Count == 1)
                     {
-                        FrmMain frm = new FrmMain();
+                        MainForm frm = new MainForm();
                         frm.Show();
                         this.Hide();
                     }

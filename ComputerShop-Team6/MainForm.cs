@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Windows.Input;
 
 namespace ComputerShop_Team6
 {
@@ -97,15 +98,34 @@ namespace ComputerShop_Team6
 
         private void MainForm_Load(object sender, EventArgs e)
         {
+            MainForm uc_mainform = new MainForm();
+            //AddUserControl(uc_mainform);
+            if (UserDetail.UserType == "Stock")
+            {
+                btnSale.Visible = false;
+                btnInvoice.Visible = false;
+                btnCustomer.Visible = false;
+                btnEmployee.Visible = false;
+                btnUser.Visible = false;
+            }
+            else if (UserDetail.UserType == "Sale")
+            {
+                btnProduct.Visible = false;
+                btnCategory.Visible = false;
+                btnStock.Visible = false;
+                btnSupplier.Visible = false;
+                btnEmployee.Visible = false;
+                btnUser.Visible = false;
+            }
 
         }
 
         private void btnLogout_Click(object sender, EventArgs e)
         {
             this.Hide();
-            View.frmLogin mylogin = new View.frmLogin();
+            frmLogin mylogin = new frmLogin();
             mylogin.Show();
-
+            this.Close();
         }
     }
 }
