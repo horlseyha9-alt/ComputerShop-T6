@@ -374,7 +374,7 @@ namespace ComputerShop_Team6
         {
             RecalculateCartTotals();
         }
-        MainForm main = new MainForm();
+        //MainForm main = new MainForm();
       //  frmSaleInvoice saleinvoice = new frmSaleInvoice();
         frmInvoice invoice = new frmInvoice();
         private void btnCompleteSale_Click(object sender, EventArgs e)

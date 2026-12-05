@@ -56,12 +56,12 @@ namespace ComputerShop_Team6
                         MainForm mydashboard = new MainForm();
                         mydashboard.Show();
                     }
-                    if (dt.Rows.Count == 1)
-                    {
-                        MainForm frm = new MainForm();
-                        frm.Show();
-                        this.Hide();
-                    }
+                    //if (dt.Rows.Count == 1)
+                    //{
+                    //    MainForm frm = new MainForm();
+                    //    frm.Show();
+                    //    this.Hide();
+                    //}
                     else
                     {
                         MessageBox.Show("Error: failed to login ");

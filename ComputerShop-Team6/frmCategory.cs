@@ -14,7 +14,7 @@ namespace ComputerShop_Team6
     public partial class frmCategory : Form
     {
         Functions fn = new Functions();
-        MainForm main = new MainForm();
+       // MainForm main = new MainForm();
         public frmCategory()
         {
             InitializeComponent();

@@ -14,10 +14,14 @@ namespace ComputerShop_Team6
 {
     public partial class MainForm : Form
     {
+        private string userType;
+        private string username;
         Functions fn = new Functions();
         public MainForm()
         {
             InitializeComponent();
+            lblShowUserName.Text = UserDetail.UserName;
+            lblShowUserType.Text = UserDetail.UserType;
         }
         
        public void OpenForm(Form frm)
@@ -98,6 +102,14 @@ namespace ComputerShop_Team6
 
         private void MainForm_Load(object sender, EventArgs e)
         {
+            OpenForm(new frmDashboard());
+            SetActiveButton(btnDashboard);
+            timer1.Start();
+            // Display Username and UserType on the StatusStrip / Labels
+           
+
+            // Apply role permissions
+            //ApplyPermission(userType);
             MainForm uc_mainform = new MainForm();
             //AddUserControl(uc_mainform);
             if (UserDetail.UserType == "Stock")
@@ -122,10 +134,26 @@ namespace ComputerShop_Team6
 
         private void btnLogout_Click(object sender, EventArgs e)
         {
-            this.Hide();
+            //this.Hide();
             frmLogin mylogin = new frmLogin();
             mylogin.Show();
             this.Close();
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            lblShowDataTime.Text = DateTime.Now.ToString("F");
+        }
+
+        private void statusStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
+
+        private void btnDashboard_Click(object sender, EventArgs e)
+        {
+            OpenForm(new frmDashboard());
+            SetActiveButton(btnDashboard);
         }
     }
 }

@@ -28,8 +28,16 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.panelShow = new System.Windows.Forms.Panel();
             this.panelLeft = new Guna.UI2.WinForms.Guna2Panel();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
+            this.statusStrip1 = new System.Windows.Forms.StatusStrip();
+            this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
+            this.lblShowUserName = new System.Windows.Forms.ToolStripStatusLabel();
+            this.toolStripStatusLabel3 = new System.Windows.Forms.ToolStripStatusLabel();
+            this.lblShowUserType = new System.Windows.Forms.ToolStripStatusLabel();
+            this.lblShowDataTime = new System.Windows.Forms.ToolStripStatusLabel();
             this.btnLogout = new FontAwesome.Sharp.IconButton();
             this.btnUser = new FontAwesome.Sharp.IconButton();
             this.btnEmployee = new FontAwesome.Sharp.IconButton();
@@ -41,12 +49,6 @@
             this.btnProduct = new FontAwesome.Sharp.IconButton();
             this.btnSale = new FontAwesome.Sharp.IconButton();
             this.btnDashboard = new FontAwesome.Sharp.IconButton();
-            this.statusStrip1 = new System.Windows.Forms.StatusStrip();
-            this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
-            this.toolStripStatusLabel2 = new System.Windows.Forms.ToolStripStatusLabel();
-            this.toolStripStatusLabel3 = new System.Windows.Forms.ToolStripStatusLabel();
-            this.lblShowUserType = new System.Windows.Forms.ToolStripStatusLabel();
-            this.lblShowDateTime = new System.Windows.Forms.ToolStripStatusLabel();
             this.panelLeft.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.SuspendLayout();
@@ -56,9 +58,9 @@
             this.panelShow.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panelShow.Location = new System.Drawing.Point(247, 77);
+            this.panelShow.Location = new System.Drawing.Point(247, 6);
             this.panelShow.Name = "panelShow";
-            this.panelShow.Size = new System.Drawing.Size(1220, 748);
+            this.panelShow.Size = new System.Drawing.Size(1220, 757);
             this.panelShow.TabIndex = 7;
             // 
             // panelLeft
@@ -76,12 +78,69 @@
             this.panelLeft.Controls.Add(this.btnSale);
             this.panelLeft.Controls.Add(this.btnDashboard);
             this.panelLeft.CustomBorderColor = System.Drawing.Color.Transparent;
-            this.panelLeft.Location = new System.Drawing.Point(0, 77);
+            this.panelLeft.Location = new System.Drawing.Point(0, 6);
             this.panelLeft.Margin = new System.Windows.Forms.Padding(10);
             this.panelLeft.Name = "panelLeft";
             this.panelLeft.Padding = new System.Windows.Forms.Padding(10);
-            this.panelLeft.Size = new System.Drawing.Size(246, 748);
+            this.panelLeft.Size = new System.Drawing.Size(246, 757);
             this.panelLeft.TabIndex = 6;
+            // 
+            // timer1
+            // 
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
+            // 
+            // statusStrip1
+            // 
+            this.statusStrip1.BackColor = System.Drawing.Color.Transparent;
+            this.statusStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolStripStatusLabel1,
+            this.lblShowUserName,
+            this.toolStripStatusLabel3,
+            this.lblShowUserType,
+            this.lblShowDataTime});
+            this.statusStrip1.Location = new System.Drawing.Point(0, 820);
+            this.statusStrip1.Name = "statusStrip1";
+            this.statusStrip1.Size = new System.Drawing.Size(1467, 26);
+            this.statusStrip1.TabIndex = 1;
+            this.statusStrip1.Text = "statusStrip1";
+            this.statusStrip1.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.statusStrip1_ItemClicked);
+            // 
+            // toolStripStatusLabel1
+            // 
+            this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
+            this.toolStripStatusLabel1.Size = new System.Drawing.Size(89, 20);
+            this.toolStripStatusLabel1.Text = "User Name: ";
+            // 
+            // lblShowUserName
+            // 
+            this.lblShowUserName.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblShowUserName.ForeColor = System.Drawing.Color.Blue;
+            this.lblShowUserName.Name = "lblShowUserName";
+            this.lblShowUserName.Size = new System.Drawing.Size(121, 20);
+            this.lblShowUserName.Text = "ShowUserName";
+            // 
+            // toolStripStatusLabel3
+            // 
+            this.toolStripStatusLabel3.Name = "toolStripStatusLabel3";
+            this.toolStripStatusLabel3.Size = new System.Drawing.Size(80, 20);
+            this.toolStripStatusLabel3.Text = "User Type: ";
+            // 
+            // lblShowUserType
+            // 
+            this.lblShowUserType.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblShowUserType.ForeColor = System.Drawing.Color.Lime;
+            this.lblShowUserType.Name = "lblShowUserType";
+            this.lblShowUserType.Size = new System.Drawing.Size(112, 20);
+            this.lblShowUserType.Text = "ShowUserType";
+            // 
+            // lblShowDataTime
+            // 
+            this.lblShowDataTime.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblShowDataTime.ForeColor = System.Drawing.Color.Blue;
+            this.lblShowDataTime.Name = "lblShowDataTime";
+            this.lblShowDataTime.Size = new System.Drawing.Size(115, 20);
+            this.lblShowDataTime.Text = "ShowDataTime";
             // 
             // btnLogout
             // 
@@ -322,57 +381,7 @@
             this.btnDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnDashboard.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnDashboard.UseVisualStyleBackColor = true;
-            // 
-            // statusStrip1
-            // 
-            this.statusStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
-            this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.toolStripStatusLabel1,
-            this.toolStripStatusLabel2,
-            this.toolStripStatusLabel3,
-            this.lblShowUserType,
-            this.lblShowDateTime});
-            this.statusStrip1.Location = new System.Drawing.Point(0, 820);
-            this.statusStrip1.Name = "statusStrip1";
-            this.statusStrip1.Size = new System.Drawing.Size(1467, 26);
-            this.statusStrip1.TabIndex = 5;
-            this.statusStrip1.Text = "statusStrip1";
-            // 
-            // toolStripStatusLabel1
-            // 
-            this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
-            this.toolStripStatusLabel1.Size = new System.Drawing.Size(75, 20);
-            this.toolStripStatusLabel1.Text = "Username";
-            // 
-            // toolStripStatusLabel2
-            // 
-            this.toolStripStatusLabel2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.toolStripStatusLabel2.ForeColor = System.Drawing.Color.Blue;
-            this.toolStripStatusLabel2.Name = "toolStripStatusLabel2";
-            this.toolStripStatusLabel2.Size = new System.Drawing.Size(116, 20);
-            this.toolStripStatusLabel2.Text = "Showusername";
-            // 
-            // toolStripStatusLabel3
-            // 
-            this.toolStripStatusLabel3.Name = "toolStripStatusLabel3";
-            this.toolStripStatusLabel3.Size = new System.Drawing.Size(67, 20);
-            this.toolStripStatusLabel3.Text = "Usertype";
-            // 
-            // lblShowUserType
-            // 
-            this.lblShowUserType.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblShowUserType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
-            this.lblShowUserType.Name = "lblShowUserType";
-            this.lblShowUserType.Size = new System.Drawing.Size(112, 20);
-            this.lblShowUserType.Text = "ShowUserType";
-            // 
-            // lblShowDateTime
-            // 
-            this.lblShowDateTime.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblShowDateTime.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
-            this.lblShowDateTime.Name = "lblShowDateTime";
-            this.lblShowDateTime.Size = new System.Drawing.Size(115, 20);
-            this.lblShowDateTime.Text = "ShowDateTime";
+            this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
             // 
             // MainForm
             // 
@@ -381,9 +390,9 @@
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1467, 846);
             this.ControlBox = false;
+            this.Controls.Add(this.statusStrip1);
             this.Controls.Add(this.panelShow);
             this.Controls.Add(this.panelLeft);
-            this.Controls.Add(this.statusStrip1);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4);
             this.MaximizeBox = false;
@@ -415,12 +424,13 @@
         private FontAwesome.Sharp.IconButton btnProduct;
         private FontAwesome.Sharp.IconButton btnSale;
         private FontAwesome.Sharp.IconButton btnDashboard;
+        private FontAwesome.Sharp.IconButton btnLogout;
+        private System.Windows.Forms.Timer timer1;
         private System.Windows.Forms.StatusStrip statusStrip1;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel2;
+        private System.Windows.Forms.ToolStripStatusLabel lblShowUserName;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel3;
         private System.Windows.Forms.ToolStripStatusLabel lblShowUserType;
-        private System.Windows.Forms.ToolStripStatusLabel lblShowDateTime;
-        private FontAwesome.Sharp.IconButton btnLogout;
+        private System.Windows.Forms.ToolStripStatusLabel lblShowDataTime;
     }
 }
