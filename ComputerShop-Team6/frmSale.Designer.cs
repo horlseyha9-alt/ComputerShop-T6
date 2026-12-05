@@ -36,7 +36,7 @@
             this.label5 = new System.Windows.Forms.Label();
             this.cboCashier = new System.Windows.Forms.ComboBox();
             this.txtDiscount = new System.Windows.Forms.TextBox();
-            this.txtTotal = new System.Windows.Forms.TextBox();
+            this.txtTotalPaid = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
@@ -98,7 +98,7 @@
             this.cboCustomer.FormattingEnabled = true;
             this.cboCustomer.Location = new System.Drawing.Point(19, 255);
             this.cboCustomer.Name = "cboCustomer";
-            this.cboCustomer.Size = new System.Drawing.Size(442, 33);
+            this.cboCustomer.Size = new System.Drawing.Size(508, 33);
             this.cboCustomer.TabIndex = 3;
             // 
             // label5
@@ -118,7 +118,7 @@
             this.cboCashier.FormattingEnabled = true;
             this.cboCashier.Location = new System.Drawing.Point(19, 332);
             this.cboCashier.Name = "cboCashier";
-            this.cboCashier.Size = new System.Drawing.Size(442, 33);
+            this.cboCashier.Size = new System.Drawing.Size(508, 33);
             this.cboCashier.TabIndex = 5;
             // 
             // txtDiscount
@@ -128,14 +128,15 @@
             this.txtDiscount.Name = "txtDiscount";
             this.txtDiscount.Size = new System.Drawing.Size(208, 33);
             this.txtDiscount.TabIndex = 6;
+            this.txtDiscount.TextChanged += new System.EventHandler(this.txtDiscount_TextChanged);
             // 
-            // txtTotal
+            // txtTotalPaid
             // 
-            this.txtTotal.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtTotal.Location = new System.Drawing.Point(253, 413);
-            this.txtTotal.Name = "txtTotal";
-            this.txtTotal.Size = new System.Drawing.Size(208, 33);
-            this.txtTotal.TabIndex = 7;
+            this.txtTotalPaid.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtTotalPaid.Location = new System.Drawing.Point(319, 413);
+            this.txtTotalPaid.Name = "txtTotalPaid";
+            this.txtTotalPaid.Size = new System.Drawing.Size(208, 33);
+            this.txtTotalPaid.TabIndex = 7;
             // 
             // label6
             // 
@@ -153,7 +154,7 @@
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.Black;
-            this.label7.Location = new System.Drawing.Point(248, 385);
+            this.label7.Location = new System.Drawing.Point(314, 385);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(48, 25);
             this.label7.TabIndex = 9;
@@ -197,7 +198,7 @@
             this.lblSubTotal.AutoSize = true;
             this.lblSubTotal.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblSubTotal.ForeColor = System.Drawing.Color.Gray;
-            this.lblSubTotal.Location = new System.Drawing.Point(387, 468);
+            this.lblSubTotal.Location = new System.Drawing.Point(411, 468);
             this.lblSubTotal.Name = "lblSubTotal";
             this.lblSubTotal.Size = new System.Drawing.Size(72, 21);
             this.lblSubTotal.TabIndex = 13;
@@ -208,7 +209,7 @@
             this.lblDiscount.AutoSize = true;
             this.lblDiscount.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDiscount.ForeColor = System.Drawing.Color.Gray;
-            this.lblDiscount.Location = new System.Drawing.Point(387, 500);
+            this.lblDiscount.Location = new System.Drawing.Point(411, 500);
             this.lblDiscount.Name = "lblDiscount";
             this.lblDiscount.Size = new System.Drawing.Size(74, 21);
             this.lblDiscount.TabIndex = 14;
@@ -219,7 +220,7 @@
             this.lblTotal.AutoSize = true;
             this.lblTotal.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotal.ForeColor = System.Drawing.Color.Black;
-            this.lblTotal.Location = new System.Drawing.Point(406, 531);
+            this.lblTotal.Location = new System.Drawing.Point(410, 531);
             this.lblTotal.Name = "lblTotal";
             this.lblTotal.Size = new System.Drawing.Size(55, 25);
             this.lblTotal.TabIndex = 15;
@@ -229,10 +230,11 @@
             // 
             this.btnCompleteSale.Location = new System.Drawing.Point(19, 579);
             this.btnCompleteSale.Name = "btnCompleteSale";
-            this.btnCompleteSale.Size = new System.Drawing.Size(441, 48);
+            this.btnCompleteSale.Size = new System.Drawing.Size(508, 48);
             this.btnCompleteSale.TabIndex = 16;
             this.btnCompleteSale.Text = "Complete Sale";
             this.btnCompleteSale.UseVisualStyleBackColor = true;
+            this.btnCompleteSale.Click += new System.EventHandler(this.btnCompleteSale_Click_1);
             // 
             // pnCart
             // 
@@ -246,7 +248,7 @@
             this.pnCart.Controls.Add(this.label8);
             this.pnCart.Controls.Add(this.label7);
             this.pnCart.Controls.Add(this.label6);
-            this.pnCart.Controls.Add(this.txtTotal);
+            this.pnCart.Controls.Add(this.txtTotalPaid);
             this.pnCart.Controls.Add(this.txtDiscount);
             this.pnCart.Controls.Add(this.cboCashier);
             this.pnCart.Controls.Add(this.label5);
@@ -256,18 +258,22 @@
             this.pnCart.CustomBorderColor = System.Drawing.Color.Gray;
             this.pnCart.Location = new System.Drawing.Point(911, 103);
             this.pnCart.Name = "pnCart";
-            this.pnCart.Size = new System.Drawing.Size(474, 630);
+            this.pnCart.Size = new System.Drawing.Size(541, 630);
             this.pnCart.TabIndex = 4;
             // 
             // flpProductCard
             // 
+            this.flpProductCard.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.flpProductCard.BackColor = System.Drawing.Color.Transparent;
             this.flpProductCard.Controls.Add(this.lblNoItem);
             this.flpProductCard.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
             this.flpProductCard.Location = new System.Drawing.Point(19, 50);
+            this.flpProductCard.Margin = new System.Windows.Forms.Padding(0);
             this.flpProductCard.Name = "flpProductCard";
-            this.flpProductCard.Size = new System.Drawing.Size(441, 174);
-            this.flpProductCard.TabIndex = 17;
+            this.flpProductCard.Size = new System.Drawing.Size(508, 174);
+            this.flpProductCard.TabIndex = 5;
             this.flpProductCard.WrapContents = false;
             // 
             // lblNoItem
@@ -284,9 +290,8 @@
             // txtSearchProduct
             // 
             this.txtSearchProduct.BackColor = System.Drawing.Color.White;
-            this.txtSearchProduct.BorderColor = System.Drawing.Color.Black;
+            this.txtSearchProduct.BorderColor = System.Drawing.Color.Transparent;
             this.txtSearchProduct.BorderRadius = 8;
-            this.txtSearchProduct.BorderStyle = System.Drawing.Drawing2D.DashStyle.Custom;
             this.txtSearchProduct.Cursor = System.Windows.Forms.Cursors.IBeam;
             this.txtSearchProduct.DefaultText = "";
             this.txtSearchProduct.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
@@ -312,7 +317,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1395, 746);
+            this.ClientSize = new System.Drawing.Size(1464, 746);
             this.Controls.Add(this.pnCart);
             this.Controls.Add(this.flpProduct);
             this.Controls.Add(this.txtSearchProduct);
@@ -343,7 +348,7 @@
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.ComboBox cboCashier;
         private System.Windows.Forms.TextBox txtDiscount;
-        private System.Windows.Forms.TextBox txtTotal;
+        private System.Windows.Forms.TextBox txtTotalPaid;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label8;

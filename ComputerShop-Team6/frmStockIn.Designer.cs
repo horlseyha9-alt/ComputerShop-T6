@@ -259,6 +259,7 @@
             this.dgviewStockIn.Size = new System.Drawing.Size(1324, 406);
             this.dgviewStockIn.TabIndex = 51;
             this.dgviewStockIn.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgviewStockIn_CellClick);
+            this.dgviewStockIn.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgviewStockIn_CellContentClick);
             // 
             // frmStockIn
             // 

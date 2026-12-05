@@ -333,5 +333,10 @@ namespace ComputerShop_Team6
                 }
             }
         }
+
+        private void dgviewStockIn_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

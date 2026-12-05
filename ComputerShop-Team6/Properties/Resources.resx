@@ -136,7 +136,7 @@
   <data name="Computer Shop" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Computer Shop.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Image Upload Icon Photo Upload Icon, Photo Icons, Upload Icons, Object PNG and Vector with Transparent Background for Free Download" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Image Upload Icon Photo Upload Icon, Photo Icons, Upload Icons, Object PNG and Vector with Transparent Background for Free Download.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icons8-close-40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icons8-close-40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
